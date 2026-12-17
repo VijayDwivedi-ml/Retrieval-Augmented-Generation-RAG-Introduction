@@ -53,8 +53,7 @@ The programme covers the foundations of modern Large Language Models (LLMs), pro
 ```text
 .
 ├── README.md
-├── PDF/
-│   └── Upload course PDFs and reference documents here
+├── PDF_files
 └── code/
     └── Upload code examples and practical implementations here
 ```
