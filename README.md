@@ -60,7 +60,6 @@ The programme covers the foundations of modern Large Language Models (LLMs), pro
 
 ## How to Use This Repository
 
-- Browse the **PDF/** folder for course notes, reference material, and supporting documents.
 - Browse the **code/** folder for code examples and practical exercises.
 - Repository content will be added and updated as the training programme progresses.
 
